@@ -11,7 +11,7 @@ const Hero = () => {
                 <div>
                     <span className='bg-orange-500 text-lg px-5 py-2 rounded-full text-amber-20000'>Export Best Quality...</span><br></br>
                     <h1 className='md:text-7xl/20 text-5xl/14 font-bold mt-4'>
-                        Tasty Oraganic<span className='text-orange-500' > Fruits</span> & <span className='text-orange-500'>Vegtables</span> In Your City
+                        Tasty Organic<span className='text-orange-500' > Fruits</span> & <span className='text-orange-500'>Vegtables</span> In Your City
                     </h1>
                     <p className='text-zinc-600 md:text-lg text-md mt-5 mb-10'>Bread for a high content of beneficial
                         substances. Our Products all fresh and Healthy.</p>
@@ -25,6 +25,7 @@ const Hero = () => {
                 </div>
 
             </div>
+            
 
         </section >
     )

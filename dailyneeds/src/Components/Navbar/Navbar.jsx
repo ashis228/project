@@ -9,13 +9,13 @@ const Navbar = () => {
 
     const toggleMenu = () => {
 
-        setShowMenu(!showMenu)
+        setShowMenu(showMenu)
     }
     return (
         <header className='bg-white fixed top-0 right-0 left-0 '>
             <nav className='bg-red-300 max-w-[1400px]mx-auto px-5 md:h-[14vh] h-[12vh] flex justify-between items-center'>
                 {/*Logo*/}
-                <a href='#' className='text-3xl font-semibold'>Gr<span className='text-orange-300 uppercase'>o</span>cify</a>
+                <a href='#' className='text-3xl font-semibold'>Daily<span className='text-orange-700 uppercase'>N</span>eeds</a>
                 {/*Desktop Menu*/}
                 <ul className='md:flex items-center gap-x-15 hidden'>
                     <li><a href="#" className='font-semibold tracking-wider text-orange-500'>Home</a></li>
@@ -52,7 +52,7 @@ const Navbar = () => {
 
                 </div>
                 {/* Mobile Menu */}
-                <ul className={`flex flex-col gap-y-10 bg-orange-500/15 backdrop-blur-xl rounded-xl p-3 items-center gap-x-15 md:hidden absolute top-30 -left-full transform -translate-x-1/ ${showMenu ? 'left-1-2' : " "}`}>
+                <ul className={`flex flex-col gap-y-10 bg-orange-500/15 backdrop-blur-xl rounded-xl p-3 items-center gap-x-15 md:hidden absolute top-30 -left-full transform -translate-x-1/ ${showMenu} ? 'left-1-2' : " "}`}>
                     <li><a href="#" className='font-semibold tracking-wider hover:text-orange-500'>Home</a></li>
 
 
